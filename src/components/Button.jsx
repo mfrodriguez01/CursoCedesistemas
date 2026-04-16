@@ -7,3 +7,4 @@ function Button({ texto, onClick }) {
 }
 
 export default Button;
+

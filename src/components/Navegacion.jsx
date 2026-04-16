@@ -1,21 +1,22 @@
 
-
+import { NavLink } from "react-router-dom";
 
 function Navegacion() {
   return (
-    <> 
-        <nav>
-            <ul className ="navegacion">
-                <li><a href="#Inicio">Inicio</a></li>
-                <li><a href="#ValorActual">Valor Actual</a></li>
-                <li><a href="#Historial">Historial</a></li>
-                <li><a href="#Formulario">Formulario</a></li>
-            </ul>
-        </nav>
-    </>        
+    <>
+      <nav className="navegacion">
+
+        <NavLink to="/">Principal</NavLink>
+        <NavLink to="/Formulario">Formulario</NavLink>
+        <NavLink to="/CompraBitcoin">BTC</NavLink>
+        <NavLink to="/Carrito">Carrito</NavLink>
+        <NavLink to="/Productos">Productos</NavLink>
+
+      </nav>
+    </>
   );
 }
 
-export {Navegacion}
+export { Navegacion }
 
 
